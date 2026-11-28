@@ -1,0 +1,21 @@
+{
+  "mega": "demo",
+  "agent": "Add a mounting hole",
+  "id": "demo-where",
+  "kind": "decision",
+  "title": "Where the new hole goes",
+  "question": "Where should the hole go?",
+  "recommend": "1",
+  "options": [
+    {
+      "label": "1",
+      "title": "Centre of the long side",
+      "notice": "The bracket hangs level on one screw."
+    },
+    {
+      "label": "2",
+      "title": "Near the corner",
+      "notice": "Leaves room for a cable, and needs a second screw."
+    }
+  ]
+}

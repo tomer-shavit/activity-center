@@ -1,0 +1,12 @@
+{
+  "mega": "demo",
+  "agent": "Raise prices 5%",
+  "id": "demo-prices",
+  "kind": "sheet",
+  "title": "The price list after the 5% rise",
+  "question": "Are these prices right?",
+  "file": "prices.csv",
+  "decided": [
+    "Prices round to the nearest 0.05"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "mega": "demo",
+  "agent": "Add a mounting hole",
+  "id": "demo-bracket",
+  "kind": "model",
+  "title": "The bracket with its new shape",
+  "question": "Is this the shape you want?",
+  "file": "bracket.stl"
+}

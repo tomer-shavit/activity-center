@@ -1,0 +1,62 @@
+{
+  "mega": "demo",
+  "agent": "Fix the slow checkout",
+  "id": "demo-outage",
+  "kind": "timeline",
+  "title": "Checkout failed for 4 minutes last night",
+  "question": "Ship the fix?",
+  "action": "Ship it",
+  "timeZone": "UTC",
+  "events": [
+    {
+      "id": "e1",
+      "at": "2026-03-02T22:14:05Z",
+      "who": "Deploy",
+      "what": "Version 41 went live",
+      "detail": "The release log shows version 41 at 22:14.",
+      "tone": "ok"
+    },
+    {
+      "id": "e2",
+      "at": "2026-03-02T22:16:40Z",
+      "who": "Checkout",
+      "what": "Payments started to time out",
+      "detail": "The first timeout is in the server log at 22:16:40.",
+      "tone": "bad"
+    },
+    {
+      "id": "e3",
+      "at": "2026-03-02T22:17:10Z",
+      "who": "Alarm",
+      "what": "The error alarm fired",
+      "detail": "More than 5 errors in one minute.",
+      "tone": "warn"
+    },
+    {
+      "id": "e4",
+      "at": "2026-03-02T22:20:30Z",
+      "who": "Deploy",
+      "what": "Rolled back to version 40",
+      "detail": "The on-call person pressed roll back.",
+      "tone": "ok"
+    },
+    {
+      "id": "e5",
+      "at": "2026-03-02T22:20:55Z",
+      "who": "Checkout",
+      "what": "Payments worked again",
+      "detail": "The last timeout is at 22:20:41.",
+      "tone": "ok"
+    }
+  ],
+  "changed": [
+    {
+      "text": "The payment call waits 10 seconds, not 2"
+    }
+  ],
+  "proof": [
+    {
+      "text": "A test replays the slow payment and passes"
+    }
+  ]
+}

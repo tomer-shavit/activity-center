@@ -1,0 +1,10 @@
+{
+  "mega": "demo",
+  "agent": "Raise prices 5%",
+  "id": "demo-notes",
+  "kind": "doc",
+  "title": "The note customers get about the new prices",
+  "question": "Send this note?",
+  "action": "Approve",
+  "file": "price-note.md"
+}

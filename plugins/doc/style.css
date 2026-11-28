@@ -1,0 +1,26 @@
+.doc{position:absolute;display:flex;gap:16px}
+.doc-wait{align-items:center;justify-content:center}
+.doc-page{flex:1;min-width:0;overflow:auto;padding:28px 44px;border:1px solid var(--line);border-radius:var(--r-s);background:var(--paper);font-size:19px;line-height:1.55;color:var(--ink)}
+.doc-part{max-width:920px;margin:0 0 4px;padding:4px 14px;border-radius:var(--r-xs);cursor:pointer;overflow-wrap:anywhere;transition:background .15s var(--ease)}
+.doc-part:hover{background:rgb(from var(--brand) r g b / .05)}
+.doc-part.changed{background:var(--warn-bg)}
+.doc-part.on{background:rgb(from var(--brand) r g b / .1)}
+.doc-part>*{margin:6px 0}
+.doc-part h1{font-size:34px;line-height:1.2}
+.doc-part h2{font-size:26px;line-height:1.25;margin-top:18px}
+.doc-part h3{font-size:21px;line-height:1.3;margin-top:12px}
+.doc-part ul,.doc-part ol{padding-left:26px}
+.doc-part li{margin:4px 0}
+.doc-part a{color:var(--brand)}
+.doc-part code{font-size:.88em;padding:1px 5px;border-radius:var(--r-2xs);background:var(--brand-bg)}
+.doc-part table{border-collapse:collapse;font-size:16px;line-height:1.4}
+.doc-part th,.doc-part td{padding:8px 10px;border:1px solid var(--line);text-align:left;vertical-align:top}
+.doc-part th{font-weight:700;background:var(--brand-bg)}
+.doc-empty{color:var(--mute)}
+.doc-bad{color:var(--bad);font-weight:600;font-size:15px}
+.doc-edit{display:block;width:100%;box-sizing:border-box;min-height:220px;max-height:420px;margin-top:10px;padding:10px 12px;border:1px solid var(--line-strong);border-radius:var(--r-m);background:var(--paper);font:inherit;font-size:16px;line-height:1.45;color:var(--ink);resize:none;field-sizing:content}
+.doc-edit-foot{display:flex;align-items:center;justify-content:flex-end;gap:12px;min-height:40px;margin-top:8px}
+.doc-edit-foot .doc-bad{margin-right:auto}
+.doc-save{height:36px;padding:0 16px;border:0;border-radius:var(--r-s);background:var(--brand);color:var(--white);font:inherit;font-weight:600;cursor:pointer}
+.doc-save:hover{background:var(--brand-hover)}
+.doc-save:disabled{background:var(--dim-faint);cursor:default}

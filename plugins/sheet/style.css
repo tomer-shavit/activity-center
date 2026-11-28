@@ -1,0 +1,11 @@
+.sheet{position:absolute;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.sheet-top{display:flex;align-items:center;gap:16px;height:44px;flex:none}
+.sheet-top input{width:420px;height:40px;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-s);background:var(--paper);font:inherit;color:inherit}
+.sheet-pick{margin-left:auto;color:var(--bad);font-weight:600}
+.sheet-scroll{flex:1;min-height:0;overflow:auto;border:1px solid var(--line);border-radius:var(--r-s);background:var(--paper)}
+.sheet-row{display:flex;height:36px;align-items:center;border-bottom:1px solid var(--line);cursor:pointer;box-sizing:border-box}
+.sheet-row:hover{background:rgb(from var(--brand) r g b / .06)}
+.sheet-row.on{background:rgb(from var(--brand) r g b / .14)}
+.sheet-row>span,.sheet-row>button{flex:none;padding:0 10px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;box-sizing:border-box;text-align:left}
+.sheet-head{position:sticky;top:0;z-index:1;background:var(--paper);font-weight:600;cursor:default}
+.sheet-head button{height:100%;border:0;background:none;font:inherit;color:inherit;cursor:pointer}

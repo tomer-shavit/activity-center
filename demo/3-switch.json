@@ -1,0 +1,32 @@
+{
+  "mega": "demo",
+  "agent": "Add a dark theme",
+  "id": "demo-switch",
+  "kind": "variants",
+  "title": "Three looks for the dark mode switch",
+  "question": "Which switch do you want?",
+  "round": 1,
+  "options": [
+    {
+      "label": "1",
+      "pane": {
+        "htmlFile": "look-a.html"
+      },
+      "note": "A switch"
+    },
+    {
+      "label": "2",
+      "pane": {
+        "htmlFile": "look-b.html"
+      },
+      "note": "Two buttons"
+    },
+    {
+      "label": "3",
+      "pane": {
+        "htmlFile": "look-c.html"
+      },
+      "note": "A menu"
+    }
+  ]
+}

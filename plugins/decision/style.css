@@ -1,0 +1,30 @@
+.decision{position:absolute;display:flex;flex-direction:column;gap:28px}
+.question{font-size:34px;font-weight:700;line-height:1.25;letter-spacing:-.01em;max-width:1200px}
+.options{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:20px;align-items:start}
+.option{position:relative;text-align:left;border:0;background:var(--ground);border-radius:var(--r-2xl);padding:28px;display:flex;flex-direction:column;gap:16px;transition:box-shadow .2s,background .2s,transform .2s}
+.option:hover{background:var(--ground-hover);transform:translateY(-2px)}
+.option.rec{box-shadow:inset 0 0 0 2px var(--brand)}
+.option.picked{background:var(--ok-bg);box-shadow:inset 0 0 0 3px var(--ok)}
+.option-letter{width:48px;height:48px;border-radius:var(--r-round);background:var(--ink);color:var(--white);display:grid;place-items:center;font-size:22px;font-weight:800}
+.option.picked .option-letter{background:var(--ok)}
+.option-title{font-size:26px;font-weight:700;line-height:1.25}
+.option-notice{font-size:20px;line-height:1.45;color:var(--ink-soft)}
+.confirm-back{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:16px;background:rgb(from var(--ink) r g b / .45);animation:confirm-fade .16s var(--ease)}
+.confirm-back.leaving{pointer-events:none;animation:confirm-out .12s var(--ease) forwards}
+.confirm{box-sizing:border-box;width:min(480px,100%);max-height:calc(100vh - 32px);display:flex;flex-direction:column;gap:18px;padding:24px;background:var(--paper);color:var(--ink);border-radius:var(--r-2xl);box-shadow:var(--shadow);animation:in .16s var(--ease)}
+.confirm h2{margin:0;font-size:24px;font-weight:800}
+.confirm #confirm-to{min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:6px}
+.confirm-label{font-size:15px;color:var(--ink-soft)}
+.confirm ul{margin:0;padding:0;list-style:none}
+.confirm-message{margin-top:8px;padding:12px;border-radius:var(--r-m);background:var(--ground);font-size:15px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere}
+.confirm li{padding:4px 0;font-size:17px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.confirm-err{padding:10px 12px;border-radius:var(--r-m);background:var(--bad-bg);color:var(--bad);font-size:14px}
+.confirm-actions{display:flex;justify-content:flex-end;gap:8px}
+.confirm-actions .btn{height:44px}
+.confirm-actions .btn:focus-visible,.confirm #confirm-to:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+@keyframes confirm-fade{from{opacity:0}}
+@keyframes confirm-out{to{opacity:0}}
+.rec-tag{position:absolute;top:28px;right:28px;font-size:14px;font-weight:700;color:var(--brand);background:var(--brand-bg);padding:6px 12px;border-radius:var(--r-pill)}
+.options.has-pick .option:not(.picked):not(.held){opacity:.55}
+.options.has-pick .option:not(.picked):hover{opacity:1}
+.option.held{background:var(--ok-bg);overflow:hidden}.option.held::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:var(--ok);transform-origin:left;animation:drain var(--hold) linear forwards}

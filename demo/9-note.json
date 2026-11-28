@@ -1,0 +1,9 @@
+{
+  "mega": "demo",
+  "agent": "Raise prices 5%",
+  "id": "demo-note",
+  "kind": "note",
+  "title": "The new prices go live on 1 April",
+  "question": "Anything to change before then?",
+  "body": "The price list and the customer note are both ready.\nNothing goes out until you approve the note."
+}

@@ -1,0 +1,84 @@
+{
+  "mega": "demo",
+  "agent": "Add a dark theme",
+  "id": "demo-theme",
+  "kind": "architecture",
+  "title": "The app reads its colours from one theme file",
+  "question": "Merge the dark theme?",
+  "action": "Merge",
+  "before": {
+    "nodes": [
+      {
+        "id": "screens",
+        "label": "Screens",
+        "detail": "Each screen had its own colours written in it."
+      },
+      {
+        "id": "styles",
+        "label": "Page styles",
+        "detail": "Colours were repeated in 14 style files."
+      }
+    ],
+    "edges": [
+      {
+        "from": "screens",
+        "to": "styles",
+        "label": "reads"
+      }
+    ]
+  },
+  "after": {
+    "nodes": [
+      {
+        "id": "screens",
+        "label": "Screens",
+        "detail": "Each screen asks the theme for a colour by name."
+      },
+      {
+        "id": "styles",
+        "label": "Page styles",
+        "detail": "Style files hold no colours now."
+      },
+      {
+        "id": "theme",
+        "label": "Theme file",
+        "detail": "One file with every colour, in a light and a dark set."
+      },
+      {
+        "id": "setting",
+        "label": "Computer setting",
+        "detail": "The app follows the computer's light or dark setting."
+      }
+    ],
+    "edges": [
+      {
+        "from": "screens",
+        "to": "styles",
+        "label": "reads"
+      },
+      {
+        "from": "styles",
+        "to": "theme",
+        "label": "reads"
+      },
+      {
+        "from": "setting",
+        "to": "theme",
+        "label": "picks"
+      }
+    ]
+  },
+  "changed": [
+    {
+      "text": "Every colour lives in one theme file"
+    },
+    {
+      "text": "The app follows the computer's dark setting"
+    }
+  ],
+  "proof": [
+    {
+      "text": "All 212 tests pass"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "mega": "demo",
+  "agent": "Add a dark theme",
+  "id": "demo-toggle",
+  "kind": "video",
+  "title": "The settings page has a dark mode switch",
+  "question": "Is the switch right?",
+  "videos": [
+    {
+      "label": "Before",
+      "file": "before.mp4"
+    },
+    {
+      "label": "After",
+      "file": "after.mp4"
+    }
+  ],
+  "changed": [
+    {
+      "text": "A switch on the settings page turns dark mode on"
+    }
+  ]
+}

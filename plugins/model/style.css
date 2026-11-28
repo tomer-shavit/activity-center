@@ -1,0 +1,3 @@
+.model{position:absolute;inset:0;cursor:grab}
+.model:active{cursor:grabbing}
+.model canvas{display:block}
